@@ -1,0 +1,14 @@
+airflow.db
+airflow.db-shm
+airflow.db-wal
+logs/
+__pycache__/
+*.pyc
+.env
+venv/
+data/
+airflow.cfg
+webserver_config.py
+standalone_admin_password.txt
+airflow-webserver.pid
+.DS_Store
